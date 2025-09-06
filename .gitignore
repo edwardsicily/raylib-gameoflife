@@ -1,0 +1,67 @@
+# --- Build directories ---
+build/
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+
+# --- Compiled object files ---
+*.o
+*.obj
+*.lo
+*.la
+
+# --- Compiled dynamic libraries ---
+*.so
+*.dylib
+*.dll
+
+# --- Compiled static libraries ---
+*.a
+*.lib
+
+# --- Executables ---
+*.exe
+*.out
+*.app
+*.elf
+
+# --- Logs & temp ---
+*.log
+*.tmp
+*.swp
+*.swo
+
+# --- IDE / Editor files ---
+.vscode/
+.idea/
+*.code-workspace
+*.sln
+*.vcxproj*
+*.user
+*.ncb
+*.sdf
+*.opendb
+
+# --- macOS junk ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- Windows junk ---
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# --- Raylib-generated cache (if any) ---
+*.rcd
+
+# --- CMake ---
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
